@@ -1,10 +1,9 @@
 {
-  "version": 12,
+  "version": 16,
   "communityM3uUrls": [
     "https://streams.uzunmuhalefet.com/lists/tr.m3u",
-    "https://dearbulut.github.io/iptv/playlists/country/tr.m3u",
+    "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
     "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkey.m3u8",
-    "https://iptv-org.github.io/iptv/countries/tr.m3u",
     "https://iptv-org.github.io/iptv/languages/tur.m3u"
   ],
   "channels": [
@@ -265,6 +264,70 @@
       ]
     },
     {
+      "id": "cine5",
+      "name": "Cine 5 TV",
+      "category": "Sinema",
+      "aliases": [
+        "cine 5",
+        "cine5",
+        "cine 5 tv",
+        "cine5 tv",
+        "cine 5 hd",
+        "cine5 hd"
+      ],
+      "directHlsUrls": [
+        "https://host.onlineradyotv.net:8081/cine5tv/index.m3u8"
+      ]
+    },
+    {
+      "id": "cine1",
+      "name": "Cine 1",
+      "category": "Sinema",
+      "aliases": [
+        "cine 1",
+        "cine1",
+        "cine 1 tv",
+        "cine1 tv",
+        "cine 1 hd",
+        "cine1 hd"
+      ],
+      "directHlsUrls": [
+        "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8"
+      ],
+      "webUrl": "https://cine1.com.tr/"
+    },
+    {
+      "id": "sabantv",
+      "name": "Şaban TV (Kemal Sunal)",
+      "category": "Sinema",
+      "aliases": [
+        "saban tv",
+        "saban",
+        "sabantv",
+        "saban tv 1",
+        "saban tv hd",
+        "kemal sunal",
+        "kemal sunal tv",
+        "kemalsunal",
+        "kemal sunal filmleri"
+      ]
+    },
+    {
+      "id": "tabiitv_sinema",
+      "name": "Tabii TV (Ücretsiz Sinema & Dizi)",
+      "category": "Sinema",
+      "aliases": [
+        "tabii",
+        "tabii tv",
+        "tabiitv",
+        "tabii sinema"
+      ],
+      "webUrl": "https://www.tabii.com/tr",
+      "cdnCandidates": [
+        "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8"
+      ]
+    },
+    {
       "id": "yesilcamtv",
       "name": "Yeşilçam TV",
       "category": "Sinema",
@@ -272,8 +335,21 @@
         "yesilcam tv",
         "yesilcam",
         "yesilcam 1",
-        "yesilcam sinema",
-        "yesilcam klasikleri"
+        "yesilcam sinema"
+      ]
+    },
+    {
+      "id": "yesilcam_klasikler",
+      "name": "Yeşilçam Klasikleri / Nostalji",
+      "category": "Sinema",
+      "aliases": [
+        "yesilcam 2",
+        "yesilcam klasikleri",
+        "yesilcam nostalji",
+        "nostalji sinema",
+        "nostalji tv",
+        "yesilcam film",
+        "hababam tv"
       ]
     },
     {
@@ -285,7 +361,17 @@
         "sinematurk",
         "turk sinemasi",
         "sinema tv",
-        "yesilcam 2"
+        "yerli sinema"
+      ]
+    },
+    {
+      "id": "kanalplus",
+      "name": "Kanal Plus (Sinema & Dizi)",
+      "category": "Sinema",
+      "aliases": [
+        "kanal plus",
+        "kanalplus",
+        "kanal plus tv"
       ]
     },
     {
@@ -532,7 +618,8 @@
         "tv net"
       ],
       "webUrl": "https://www.tvnet.com.tr/canli-yayin",
-      "youtubeLiveUrl": "https://www.youtube.com/@TVNET/live"
+      "youtubeLiveUrl": "https://www.youtube.com/@TVNET/live",
+      "preferYoutubeHls": true
     },
     {
       "id": "ulketv",
@@ -555,7 +642,9 @@
         "ulusal kanal",
         "ulusalkanal"
       ],
-      "webUrl": "https://www.ulusal.com.tr/"
+      "youtubeLiveUrl": "https://www.youtube.com/c/UlusalKanalTV/live",
+      "preferYoutubeHls": true,
+      "cdnCandidates": []
     },
     {
       "id": "trtbelgesel",
@@ -743,89 +832,108 @@
       ]
     },
     {
-      "id": "trtcocuk",
-      "name": "TRT Çocuk",
-      "category": "Çocuk & Müzik",
-      "aliases": [
-        "trt cocuk",
-        "trtcocuk"
-      ],
-      "webUrl": "https://www.tabii.com/tr/watch/live/trtcocuk",
-      "youtubeLiveUrl": "https://www.youtube.com/@trtcocuk/live",
-      "cdnCandidates": [
-        "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
-        "https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8"
-      ]
-    },
-    {
-      "id": "minikago",
-      "name": "minikaGO",
-      "category": "Çocuk & Müzik",
-      "aliases": [
-        "minikago",
-        "minika go"
-      ],
-      "webUrl": "https://www.minikago.com.tr/webtv/canli-yayin",
-      "cdnCandidates": [
-        "https://trkvz-live.ercdn.net/minikagohd/minikagohd.m3u8",
-        "https://trkvz-live.ercdn.net/minikago/minikago.m3u8",
-        "https://trkvz-live.daioncdn.net/minikagohd/minikagohd.m3u8",
-        "https://trkvz-live.daioncdn.net/minikago/minikago.m3u8"
-      ],
-      "useTurkuvazToken": true,
-      "referer": "https://www.minikago.com.tr/",
-      "origin": "https://www.minikago.com.tr"
-    },
-    {
-      "id": "minikacocuk",
-      "name": "minikaÇOCUK",
-      "category": "Çocuk & Müzik",
-      "aliases": [
-        "minikacocuk",
-        "minika cocuk"
-      ],
-      "webUrl": "https://www.minikacocuk.com.tr/webtv/canli-yayin",
-      "cdnCandidates": [
-        "https://trkvz-live.ercdn.net/minikacocukhd/minikacocukhd.m3u8",
-        "https://trkvz-live.ercdn.net/minikacocuk/minikacocuk.m3u8",
-        "https://trkvz-live.daioncdn.net/minikacocukhd/minikacocukhd.m3u8",
-        "https://trkvz-live.daioncdn.net/minikacocuk/minikacocuk.m3u8"
-      ],
-      "useTurkuvazToken": true,
-      "referer": "https://www.minikacocuk.com.tr/",
-      "origin": "https://www.minikacocuk.com.tr"
-    },
-    {
       "id": "kralpop",
       "name": "Kral Pop TV",
-      "category": "Çocuk & Müzik",
+      "category": "Müzik",
       "aliases": [
         "kral pop",
         "kral pop tv",
         "kralpop",
         "kral tv"
+      ],
+      "webUrl": "https://www.kralmuzik.com.tr/tv/kral-pop-tv",
+      "cdnCandidates": [
+        "https://dogus-live.daioncdn.net/kralpoptv/kralpoptv.m3u8"
       ]
     },
     {
       "id": "powerturk",
       "name": "PowerTürk TV",
-      "category": "Çocuk & Müzik",
+      "category": "Müzik",
       "aliases": [
         "powerturk",
         "powerturk tv",
         "power turk",
         "power tv"
+      ],
+      "webUrl": "https://www.powerapp.com.tr/tvs/powerturktv",
+      "cdnCandidates": [
+        "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8"
       ]
     },
     {
       "id": "dreamturk",
       "name": "Dream Türk",
-      "category": "Çocuk & Müzik",
+      "category": "Müzik",
       "aliases": [
         "dream turk",
         "dreamturk",
         "number1 turk",
         "nr1 turk"
+      ],
+      "webUrl": "https://www.dreamturk.com.tr/canli-yayin",
+      "cdnCandidates": [
+        "https://demiroren-live.daioncdn.net/dreamturk/dreamturk.m3u8"
+      ]
+    },
+    {
+      "id": "apara",
+      "name": "A Para",
+      "category": "Haber",
+      "aliases": [
+        "a para",
+        "apara",
+        "a para hd"
+      ],
+      "webUrl": "https://www.apara.com.tr/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@apara/live",
+      "useTurkuvazToken": true,
+      "referer": "https://www.apara.com.tr/",
+      "origin": "https://www.apara.com.tr",
+      "cdnCandidates": [
+        "https://trkvz-live.ercdn.net/aparahd/aparahd.m3u8",
+        "https://trkvz-live.daioncdn.net/aparahd/aparahd.m3u8"
+      ]
+    },
+    {
+      "id": "ekoturk",
+      "name": "Ekotürk",
+      "category": "Haber",
+      "aliases": [
+        "ekoturk",
+        "ekoturk tv",
+        "eko turk"
+      ],
+      "webUrl": "https://www.ekoturk.com/canli-yayin/",
+      "youtubeLiveUrl": "https://www.youtube.com/@ekoturktv/live",
+      "preferYoutubeHls": true
+    },
+    {
+      "id": "tv5",
+      "name": "TV5",
+      "category": "Haber",
+      "aliases": [
+        "tv5",
+        "tv 5",
+        "tv5 haber"
+      ],
+      "webUrl": "https://www.tv5.com.tr/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@tv5televizyonu/live",
+      "preferYoutubeHls": true
+    },
+    {
+      "id": "trtmuzik",
+      "name": "TRT Müzik",
+      "category": "Müzik",
+      "aliases": [
+        "trt muzik",
+        "trtmuzik",
+        "trt muzik hd"
+      ],
+      "webUrl": "https://www.tabii.com/tr/watch/live/trtmuzik",
+      "cdnCandidates": [
+        "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+        "https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8"
       ]
     }
   ]
