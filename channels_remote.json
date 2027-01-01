@@ -1,7 +1,6 @@
 {
-  "version": 16,
+  "version": 18,
   "communityM3uUrls": [
-    "https://streams.uzunmuhalefet.com/lists/tr.m3u",
     "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
     "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkey.m3u8",
     "https://iptv-org.github.io/iptv/languages/tur.m3u"
@@ -201,7 +200,8 @@
       ],
       "webUrl": "https://www.tv360.com.tr/canli-yayin",
       "cdnCandidates": [
-        "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8"
+        "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
+        "https://tv360-live.lg.mncdn.com/tv360_turkmedya/live.m3u8"
       ]
     },
     {
@@ -260,6 +260,7 @@
       "webUrl": "https://www.tv4.com.tr/canli-yayin",
       "youtubeLiveUrl": "https://www.youtube.com/@tv4comtr/live",
       "cdnCandidates": [
+        "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8",
         "https://turkmedya-live.ercdn.net/tv4/tv4.m3u8"
       ]
     },
@@ -293,8 +294,7 @@
       ],
       "directHlsUrls": [
         "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8"
-      ],
-      "webUrl": "https://cine1.com.tr/"
+      ]
     },
     {
       "id": "sabantv",
@@ -560,7 +560,8 @@
       "webUrl": "https://www.yirmidort.tv/canli-yayin/",
       "youtubeLiveUrl": "https://www.youtube.com/@yirmidorttv/live",
       "cdnCandidates": [
-        "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8"
+        "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
+        "https://tv24-live.lg.mncdn.com/tv24_turkmedya/live.m3u8"
       ]
     },
     {
