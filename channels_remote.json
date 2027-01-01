@@ -1,0 +1,832 @@
+{
+  "version": 12,
+  "communityM3uUrls": [
+    "https://streams.uzunmuhalefet.com/lists/tr.m3u",
+    "https://dearbulut.github.io/iptv/playlists/country/tr.m3u",
+    "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkey.m3u8",
+    "https://iptv-org.github.io/iptv/countries/tr.m3u",
+    "https://iptv-org.github.io/iptv/languages/tur.m3u"
+  ],
+  "channels": [
+    {
+      "id": "trt1",
+      "name": "TRT 1",
+      "category": "Ulusal",
+      "aliases": [
+        "trt 1",
+        "trt1",
+        "trt 1 hd"
+      ],
+      "webUrl": "https://www.tabii.com/tr/watch/live/trt1",
+      "cdnCandidates": [
+        "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+        "https://tv-trt1-avc.medya.trt.com.tr/master.m3u8",
+        "https://tv-trt1.medya.trt.com.tr/master_720.m3u8"
+      ]
+    },
+    {
+      "id": "atv",
+      "name": "ATV",
+      "category": "Ulusal",
+      "aliases": [
+        "atv",
+        "atv hd",
+        "atv turkiye",
+        "atv tr"
+      ],
+      "webUrl": "https://www.atv.com.tr/canli-yayin",
+      "cdnCandidates": [
+        "https://trkvz-live.ercdn.net/atvhd/atvhd.m3u8",
+        "https://trkvz-live.daioncdn.net/atvhd/atvhd.m3u8"
+      ],
+      "useTurkuvazToken": true,
+      "referer": "https://www.atv.com.tr/",
+      "origin": "https://www.atv.com.tr"
+    },
+    {
+      "id": "kanald",
+      "name": "Kanal D",
+      "category": "Ulusal",
+      "aliases": [
+        "kanal d",
+        "kanald",
+        "kanal d hd"
+      ],
+      "webUrl": "https://www.kanald.com.tr/canli-yayin",
+      "cdnCandidates": [
+        "https://demiroren-live.daioncdn.net/kanald/kanald.m3u8",
+        "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
+        "https://kanald-live.daioncdn.net/kanald/kanald.m3u8"
+      ]
+    },
+    {
+      "id": "showtv",
+      "name": "Show TV",
+      "category": "Ulusal",
+      "aliases": [
+        "show tv",
+        "showtv",
+        "show tv hd",
+        "show"
+      ],
+      "webUrl": "https://www.showtv.com.tr/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@showtv/live",
+      "cdnCandidates": [
+        "https://ciner-live.daioncdn.net/showtv/showtv.m3u8",
+        "https://ciner-live.ercdn.net/showtv/showtv.m3u8"
+      ]
+    },
+    {
+      "id": "startv",
+      "name": "Star TV",
+      "category": "Ulusal",
+      "aliases": [
+        "star tv",
+        "startv",
+        "star tv hd",
+        "star"
+      ],
+      "webUrl": "https://www.startv.com.tr/canli-yayin",
+      "cdnCandidates": [
+        "https://dogus-live.daioncdn.net/startv/startv.m3u8",
+        "https://dogus-live.daioncdn.net/startv/playlist.m3u8",
+        "https://dogus-live.daioncdn.net/startv/startv_720p.m3u8",
+        "https://dygvideo.akamaized.net/hls/live/2001053/startv/master.m3u8"
+      ]
+    },
+    {
+      "id": "nowtv",
+      "name": "NOW",
+      "category": "Ulusal",
+      "aliases": [
+        "now",
+        "now tv",
+        "now turkiye",
+        "fox",
+        "fox tv",
+        "fox turkiye"
+      ],
+      "webUrl": "https://www.nowtv.com.tr/canli-yayin",
+      "cdnCandidates": [
+        "https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8",
+        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8"
+      ]
+    },
+    {
+      "id": "tv8",
+      "name": "TV8",
+      "category": "Ulusal",
+      "aliases": [
+        "tv8",
+        "tv 8",
+        "tv8 hd"
+      ],
+      "webUrl": "https://www.tv8.com.tr/canli-yayin",
+      "cdnCandidates": [
+        "https://tv8-live.daioncdn.net/tv8/tv8.m3u8",
+        "https://tv8.daioncdn.net/tv8/tv8.m3u8"
+      ]
+    },
+    {
+      "id": "kanal7",
+      "name": "Kanal 7",
+      "category": "Ulusal",
+      "aliases": [
+        "kanal 7",
+        "kanal7",
+        "kanal 7 hd"
+      ],
+      "webUrl": "https://www.kanal7.com/canli-izle",
+      "cdnCandidates": [
+        "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8"
+      ]
+    },
+    {
+      "id": "teve2",
+      "name": "teve2",
+      "category": "Ulusal",
+      "aliases": [
+        "teve2",
+        "teve 2",
+        "tv2",
+        "teve2 hd"
+      ],
+      "webUrl": "https://www.teve2.com.tr/canli-yayin",
+      "cdnCandidates": [
+        "https://demiroren-live.daioncdn.net/teve2/teve2.m3u8",
+        "https://demiroren.daioncdn.net/teve2/teve2.m3u8?app=teve2_web&ce=3"
+      ]
+    },
+    {
+      "id": "a2tv",
+      "name": "a2 TV",
+      "category": "Ulusal",
+      "aliases": [
+        "a2",
+        "a2 tv",
+        "a2tv",
+        "a2 hd"
+      ],
+      "webUrl": "https://www.atv.com.tr/a2tv/canli-yayin",
+      "cdnCandidates": [
+        "https://trkvz-live.ercdn.net/a2tv/a2tv.m3u8",
+        "https://trkvz-live.daioncdn.net/a2tv/a2tv.m3u8"
+      ],
+      "useTurkuvazToken": true,
+      "referer": "https://www.atv.com.tr/",
+      "origin": "https://www.atv.com.tr"
+    },
+    {
+      "id": "beyaztv",
+      "name": "Beyaz TV",
+      "category": "Ulusal",
+      "aliases": [
+        "beyaz tv",
+        "beyaztv",
+        "beyaz tv hd"
+      ],
+      "webUrl": "https://www.beyaztv.com.tr/canli-yayin/",
+      "cdnCandidates": [
+        "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8",
+        "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8"
+      ]
+    },
+    {
+      "id": "tv360",
+      "name": "360",
+      "category": "Ulusal",
+      "aliases": [
+        "360",
+        "360 tv",
+        "tv 360"
+      ],
+      "webUrl": "https://www.tv360.com.tr/canli-yayin",
+      "cdnCandidates": [
+        "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8"
+      ]
+    },
+    {
+      "id": "trtturk",
+      "name": "TRT Türk",
+      "category": "Ulusal",
+      "aliases": [
+        "trt turk",
+        "trtturk",
+        "trt turk hd"
+      ],
+      "webUrl": "https://www.tabii.com/tr/watch/live/trtturk",
+      "cdnCandidates": [
+        "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
+      ]
+    },
+    {
+      "id": "trtavaz",
+      "name": "TRT Avaz",
+      "category": "Ulusal",
+      "aliases": [
+        "trt avaz",
+        "trtavaz",
+        "trt avaz hd"
+      ],
+      "webUrl": "https://www.tabii.com/tr/watch/live/trtavaz",
+      "cdnCandidates": [
+        "https://tv-trtavaz.medya.trt.com.tr/master.m3u8"
+      ]
+    },
+    {
+      "id": "trt2_sinema",
+      "name": "TRT 2 (Sinema & Kültür)",
+      "category": "Sinema",
+      "aliases": [
+        "trt 2",
+        "trt2",
+        "trt 2 hd"
+      ],
+      "webUrl": "https://www.tabii.com/tr/watch/live/trt2",
+      "youtubeLiveUrl": "https://www.youtube.com/@TRT2/live",
+      "cdnCandidates": [
+        "https://tv-trt2.medya.trt.com.tr/master.m3u8",
+        "https://tv-trt2.medya.trt.com.tr/master_720.m3u8"
+      ]
+    },
+    {
+      "id": "tv4",
+      "name": "TV4 (Yeşilçam & Klasik)",
+      "category": "Sinema",
+      "aliases": [
+        "tv4",
+        "tv 4",
+        "tv4 hd"
+      ],
+      "webUrl": "https://www.tv4.com.tr/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@tv4comtr/live",
+      "cdnCandidates": [
+        "https://turkmedya-live.ercdn.net/tv4/tv4.m3u8"
+      ]
+    },
+    {
+      "id": "yesilcamtv",
+      "name": "Yeşilçam TV",
+      "category": "Sinema",
+      "aliases": [
+        "yesilcam tv",
+        "yesilcam",
+        "yesilcam 1",
+        "yesilcam sinema",
+        "yesilcam klasikleri"
+      ]
+    },
+    {
+      "id": "sinematurk",
+      "name": "Sinema Türk / Türk Sineması",
+      "category": "Sinema",
+      "aliases": [
+        "sinema turk",
+        "sinematurk",
+        "turk sinemasi",
+        "sinema tv",
+        "yesilcam 2"
+      ]
+    },
+    {
+      "id": "trthaber",
+      "name": "TRT Haber",
+      "category": "Haber",
+      "aliases": [
+        "trt haber",
+        "trthaber",
+        "trt haber hd"
+      ],
+      "webUrl": "https://www.trthaber.com/canli-yayin-izle.html",
+      "youtubeLiveUrl": "https://www.youtube.com/@trthaber/live",
+      "cdnCandidates": [
+        "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+        "https://tv-trthaber.medya.trt.com.tr/master_720.m3u8"
+      ]
+    },
+    {
+      "id": "ntv",
+      "name": "NTV",
+      "category": "Haber",
+      "aliases": [
+        "ntv",
+        "ntv hd",
+        "ntv turkiye"
+      ],
+      "webUrl": "https://www.ntv.com.tr/canli-yayin/ntv",
+      "youtubeLiveUrl": "https://www.youtube.com/@NTV/live",
+      "cdnCandidates": [
+        "https://dogus-live.daioncdn.net/ntv/ntv.m3u8",
+        "https://dogus-live.daioncdn.net/ntv/playlist.m3u8",
+        "https://dogus-live.daioncdn.net/ntv/ntv_720p.m3u8"
+      ]
+    },
+    {
+      "id": "haberturk",
+      "name": "Habertürk",
+      "category": "Haber",
+      "aliases": [
+        "haberturk",
+        "haberturk tv",
+        "haber turk"
+      ],
+      "webUrl": "https://www.haberturk.com/canliyayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@HaberturkTV/live",
+      "preferYoutubeHls": true,
+      "cdnCandidates": [
+        "https://ciner-live.daioncdn.net/haberturktv/haberturktv_720p.m3u8",
+        "https://ensonhaber-live.ercdn.net/haberturk/haberturk.m3u8",
+        "https://ciner-live.daioncdn.net/haberturktv/haberturktv.m3u8"
+      ]
+    },
+    {
+      "id": "cnnturk",
+      "name": "CNN Türk",
+      "category": "Haber",
+      "aliases": [
+        "cnn turk",
+        "cnnturk",
+        "cnn turk hd"
+      ],
+      "webUrl": "https://www.cnnturk.com/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@cnnturk/live",
+      "cdnCandidates": [
+        "https://demiroren-live.daioncdn.net/cnnturk/cnnturk.m3u8",
+        "https://demiroren.daioncdn.net/cnnturk/cnnturk.m3u8?app=cnnturk_web&ce=3",
+        "https://cnnturk-live.daioncdn.net/cnnturk/cnnturk.m3u8"
+      ]
+    },
+    {
+      "id": "szctv",
+      "name": "Sözcü TV",
+      "category": "Haber",
+      "aliases": [
+        "sozcu tv",
+        "szc tv",
+        "szc",
+        "sozcu"
+      ],
+      "webUrl": "https://www.szctv.com.tr/canli-yayin-izle",
+      "youtubeLiveUrl": "https://www.youtube.com/@SozcuTelevizyonu/live",
+      "preferYoutubeHls": true,
+      "cdnCandidates": [
+        "https://szctv-live.daioncdn.net/szctv/szctv.m3u8",
+        "https://szctv-live.daioncdn.net/szctv/szctv_720p.m3u8",
+        "https://szctv-live.ercdn.net/szctv/szctv.m3u8"
+      ]
+    },
+    {
+      "id": "halktv",
+      "name": "Halk TV",
+      "category": "Haber",
+      "aliases": [
+        "halk tv",
+        "halktv",
+        "halk tv hd"
+      ],
+      "webUrl": "https://halktv.com.tr/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@Halktvkanali/live",
+      "preferYoutubeHls": true,
+      "cdnCandidates": [
+        "https://halktv-live.daioncdn.net/halktv/halktv.m3u8",
+        "https://halktv-live.daioncdn.net/halktv/halktv_1080p.m3u8",
+        "https://halktv-live.daioncdn.net/halktv/halktv_720p.m3u8"
+      ]
+    },
+    {
+      "id": "ahaber",
+      "name": "A Haber",
+      "category": "Haber",
+      "aliases": [
+        "a haber",
+        "ahaber",
+        "a haber hd"
+      ],
+      "webUrl": "https://www.ahaber.com.tr/video/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@ahaber/live",
+      "cdnCandidates": [
+        "https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8",
+        "https://trkvz-live.daioncdn.net/ahaberhd/ahaberhd.m3u8"
+      ],
+      "useTurkuvazToken": true,
+      "referer": "https://www.ahaber.com.tr/",
+      "origin": "https://www.ahaber.com.tr"
+    },
+    {
+      "id": "haberglobal",
+      "name": "Haber Global",
+      "category": "Haber",
+      "aliases": [
+        "haber global",
+        "haberglobal",
+        "haber global hd"
+      ],
+      "webUrl": "https://haberglobal.com.tr/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@haberglobal/live",
+      "cdnCandidates": [
+        "https://haberglobal-live.daioncdn.net/haberglobal/haberglobal.m3u8",
+        "https://tv.ensonhaber.com/tv/tr/haberglobal/index.m3u8",
+        "https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8"
+      ]
+    },
+    {
+      "id": "tv100",
+      "name": "TV100",
+      "category": "Haber",
+      "aliases": [
+        "tv100",
+        "tv 100",
+        "tv100 hd"
+      ],
+      "webUrl": "https://www.tv100.com/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@tv100/live",
+      "preferYoutubeHls": true,
+      "cdnCandidates": [
+        "https://tv100-live.daioncdn.net/tv100/tv100.m3u8",
+        "https://tv100.daioncdn.net/tv100/tv100.m3u8?app=web"
+      ]
+    },
+    {
+      "id": "tgrthaber",
+      "name": "TGRT Haber",
+      "category": "Haber",
+      "aliases": [
+        "tgrt haber",
+        "tgrthaber"
+      ],
+      "webUrl": "https://www.tgrthaber.com/canli",
+      "youtubeLiveUrl": "https://www.youtube.com/@tgrthaber/live",
+      "cdnCandidates": [
+        "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8",
+        "https://ensonhaber-live.ercdn.net/tgrthaber/tgrthaber.m3u8"
+      ]
+    },
+    {
+      "id": "tv24",
+      "name": "24 TV",
+      "category": "Haber",
+      "aliases": [
+        "24 tv",
+        "24tv",
+        "kanal 24",
+        "24"
+      ],
+      "webUrl": "https://www.yirmidort.tv/canli-yayin/",
+      "youtubeLiveUrl": "https://www.youtube.com/@yirmidorttv/live",
+      "cdnCandidates": [
+        "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8"
+      ]
+    },
+    {
+      "id": "bloomberght",
+      "name": "Bloomberg HT",
+      "category": "Haber",
+      "aliases": [
+        "bloomberg ht",
+        "bloomberght"
+      ],
+      "webUrl": "https://www.bloomberght.com/tv",
+      "youtubeLiveUrl": "https://www.youtube.com/@BloombergHT/live",
+      "cdnCandidates": [
+        "https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8",
+        "https://ciner-live.daioncdn.net/bloomberght/bloomberght_720p.m3u8",
+        "https://ensonhaber-live.ercdn.net/bloomberght/bloomberght.m3u8"
+      ]
+    },
+    {
+      "id": "cnbce",
+      "name": "CNBC-e (Ekonomi)",
+      "category": "Haber",
+      "aliases": [
+        "cnbc-e",
+        "cnbce",
+        "cnbc e",
+        "cnbce turkiye"
+      ],
+      "webUrl": "https://www.cnbce.com/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@cnbce/live",
+      "cdnCandidates": [
+        "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8",
+        "https://cnbce-live.daioncdn.net/cnbce/cnbce.m3u8"
+      ]
+    },
+    {
+      "id": "krttv",
+      "name": "KRT TV",
+      "category": "Haber",
+      "aliases": [
+        "krt",
+        "krt tv",
+        "krttv"
+      ],
+      "webUrl": "https://www.krttv.com.tr/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@krtcanli/live",
+      "preferYoutubeHls": true
+    },
+    {
+      "id": "tvnet",
+      "name": "TVNET",
+      "category": "Haber",
+      "aliases": [
+        "tvnet",
+        "tv net"
+      ],
+      "webUrl": "https://www.tvnet.com.tr/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@TVNET/live"
+    },
+    {
+      "id": "ulketv",
+      "name": "Ülke TV",
+      "category": "Haber",
+      "aliases": [
+        "ulke tv",
+        "ulketv",
+        "ulke"
+      ],
+      "webUrl": "https://www.ulketv.com.tr/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@ulketv/live",
+      "preferYoutubeHls": true
+    },
+    {
+      "id": "ulusalkanal",
+      "name": "Ulusal Kanal",
+      "category": "Haber",
+      "aliases": [
+        "ulusal kanal",
+        "ulusalkanal"
+      ],
+      "webUrl": "https://www.ulusal.com.tr/"
+    },
+    {
+      "id": "trtbelgesel",
+      "name": "TRT Belgesel",
+      "category": "Belgesel",
+      "aliases": [
+        "trt belgesel",
+        "trtbelgesel",
+        "trt belgesel hd"
+      ],
+      "webUrl": "https://www.tabii.com/tr/watch/live/trtbelgesel",
+      "cdnCandidates": [
+        "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
+        "https://tv-trtbelgesel.medya.trt.com.tr/master_720.m3u8"
+      ]
+    },
+    {
+      "id": "dmax",
+      "name": "DMAX",
+      "category": "Belgesel",
+      "aliases": [
+        "dmax",
+        "dmax turkiye",
+        "dmax hd"
+      ],
+      "webUrl": "https://www.dmax.com.tr/canli-izle",
+      "youtubeLiveUrl": "https://www.youtube.com/@DMAXTurkiye/live",
+      "cdnCandidates": [
+        "https://dogus-live.daioncdn.net/dmax/dmax.m3u8",
+        "https://dogus-live.daioncdn.net/dmax/dmax_720p.m3u8",
+        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=web",
+        "https://dmax-live.daioncdn.net/dmax/dmax.m3u8"
+      ]
+    },
+    {
+      "id": "tlc",
+      "name": "TLC",
+      "category": "Belgesel",
+      "aliases": [
+        "tlc",
+        "tlc turkiye",
+        "tlc hd"
+      ],
+      "webUrl": "https://www.tlctv.com.tr/canli-izle",
+      "youtubeLiveUrl": "https://www.youtube.com/@TLCTurkiye/live",
+      "cdnCandidates": [
+        "https://dogus-live.daioncdn.net/tlc/tlc.m3u8",
+        "https://dogus-live.daioncdn.net/tlc/tlc_720p.m3u8",
+        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=web",
+        "https://tlcdvr.blutv.com/blutv_tlc_dvr2/live.m3u8"
+      ]
+    },
+    {
+      "id": "tgrtbelgesel",
+      "name": "TGRT Belgesel",
+      "category": "Belgesel",
+      "aliases": [
+        "tgrt belgesel",
+        "tgrtbelgesel"
+      ],
+      "webUrl": "https://www.tgrtbelgesel.com.tr/canli-yayin",
+      "cdnCandidates": [
+        "https://ensonhaber-live.ercdn.net/tgrtbelgesel/tgrtbelgesel.m3u8",
+        "https://tgrtbelgesel-live.daioncdn.net/tgrtbelgesel/tgrtbelgesel.m3u8"
+      ]
+    },
+    {
+      "id": "yabantv",
+      "name": "Yaban TV",
+      "category": "Belgesel",
+      "aliases": [
+        "yaban tv",
+        "yabantv"
+      ],
+      "webUrl": "https://www.yabantv.com/canli-yayin"
+    },
+    {
+      "id": "ciftcitv",
+      "name": "Çiftçi TV",
+      "category": "Belgesel",
+      "aliases": [
+        "ciftci tv",
+        "ciftcitv"
+      ]
+    },
+    {
+      "id": "koytv",
+      "name": "Köy TV",
+      "category": "Belgesel",
+      "aliases": [
+        "koy tv",
+        "koytv"
+      ]
+    },
+    {
+      "id": "trtspor",
+      "name": "TRT Spor",
+      "category": "Spor",
+      "aliases": [
+        "trt spor",
+        "trtspor",
+        "trt spor hd"
+      ],
+      "webUrl": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor/",
+      "cdnCandidates": [
+        "https://tv-trtspor1.medya.trt.com.tr/master.m3u8",
+        "https://tv-trtspor1.medya.trt.com.tr/master_720.m3u8"
+      ]
+    },
+    {
+      "id": "trtsporyildiz",
+      "name": "TRT Spor Yıldız",
+      "category": "Spor",
+      "aliases": [
+        "trt spor yildiz",
+        "trt spor 2",
+        "trtsporyildiz"
+      ],
+      "webUrl": "https://www.trtspor.com.tr/canli-yayin-izle/trt-spor-yildiz/",
+      "cdnCandidates": [
+        "https://tv-trtspor2.medya.trt.com.tr/master.m3u8",
+        "https://tv-trtspor2.medya.trt.com.tr/master_720.m3u8"
+      ]
+    },
+    {
+      "id": "aspor",
+      "name": "A Spor",
+      "category": "Spor",
+      "aliases": [
+        "a spor",
+        "aspor",
+        "a spor hd"
+      ],
+      "webUrl": "https://www.aspor.com.tr/webtv/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@aspor/live",
+      "cdnCandidates": [
+        "https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8",
+        "https://trkvz-live.daioncdn.net/asporhd/asporhd.m3u8"
+      ],
+      "useTurkuvazToken": true,
+      "referer": "https://www.aspor.com.tr/",
+      "origin": "https://www.aspor.com.tr"
+    },
+    {
+      "id": "htspor",
+      "name": "HT Spor",
+      "category": "Spor",
+      "aliases": [
+        "ht spor",
+        "htspor",
+        "haberturk spor"
+      ],
+      "webUrl": "https://www.htspor.com/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@HTSpor/live",
+      "cdnCandidates": [
+        "https://ciner-live.daioncdn.net/htspor/htspor.m3u8",
+        "https://ciner-live.daioncdn.net/htspor/htspor_720p.m3u8"
+      ]
+    },
+    {
+      "id": "tv85",
+      "name": "TV8.5",
+      "category": "Spor",
+      "aliases": [
+        "tv8.5",
+        "tv 8.5",
+        "tv8,5",
+        "tv85",
+        "tv8 bucuk"
+      ],
+      "webUrl": "https://www.tv8bucuk.com/tv8-5-canli-yayin",
+      "cdnCandidates": [
+        "https://tv8-live.daioncdn.net/tv8bucuk/tv8bucuk.m3u8",
+        "https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8"
+      ]
+    },
+    {
+      "id": "fbtv",
+      "name": "FB TV",
+      "category": "Spor",
+      "aliases": [
+        "fb tv",
+        "fbtv",
+        "fenerbahce tv"
+      ]
+    },
+    {
+      "id": "trtcocuk",
+      "name": "TRT Çocuk",
+      "category": "Çocuk & Müzik",
+      "aliases": [
+        "trt cocuk",
+        "trtcocuk"
+      ],
+      "webUrl": "https://www.tabii.com/tr/watch/live/trtcocuk",
+      "youtubeLiveUrl": "https://www.youtube.com/@trtcocuk/live",
+      "cdnCandidates": [
+        "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+        "https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8"
+      ]
+    },
+    {
+      "id": "minikago",
+      "name": "minikaGO",
+      "category": "Çocuk & Müzik",
+      "aliases": [
+        "minikago",
+        "minika go"
+      ],
+      "webUrl": "https://www.minikago.com.tr/webtv/canli-yayin",
+      "cdnCandidates": [
+        "https://trkvz-live.ercdn.net/minikagohd/minikagohd.m3u8",
+        "https://trkvz-live.ercdn.net/minikago/minikago.m3u8",
+        "https://trkvz-live.daioncdn.net/minikagohd/minikagohd.m3u8",
+        "https://trkvz-live.daioncdn.net/minikago/minikago.m3u8"
+      ],
+      "useTurkuvazToken": true,
+      "referer": "https://www.minikago.com.tr/",
+      "origin": "https://www.minikago.com.tr"
+    },
+    {
+      "id": "minikacocuk",
+      "name": "minikaÇOCUK",
+      "category": "Çocuk & Müzik",
+      "aliases": [
+        "minikacocuk",
+        "minika cocuk"
+      ],
+      "webUrl": "https://www.minikacocuk.com.tr/webtv/canli-yayin",
+      "cdnCandidates": [
+        "https://trkvz-live.ercdn.net/minikacocukhd/minikacocukhd.m3u8",
+        "https://trkvz-live.ercdn.net/minikacocuk/minikacocuk.m3u8",
+        "https://trkvz-live.daioncdn.net/minikacocukhd/minikacocukhd.m3u8",
+        "https://trkvz-live.daioncdn.net/minikacocuk/minikacocuk.m3u8"
+      ],
+      "useTurkuvazToken": true,
+      "referer": "https://www.minikacocuk.com.tr/",
+      "origin": "https://www.minikacocuk.com.tr"
+    },
+    {
+      "id": "kralpop",
+      "name": "Kral Pop TV",
+      "category": "Çocuk & Müzik",
+      "aliases": [
+        "kral pop",
+        "kral pop tv",
+        "kralpop",
+        "kral tv"
+      ]
+    },
+    {
+      "id": "powerturk",
+      "name": "PowerTürk TV",
+      "category": "Çocuk & Müzik",
+      "aliases": [
+        "powerturk",
+        "powerturk tv",
+        "power turk",
+        "power tv"
+      ]
+    },
+    {
+      "id": "dreamturk",
+      "name": "Dream Türk",
+      "category": "Çocuk & Müzik",
+      "aliases": [
+        "dream turk",
+        "dreamturk",
+        "number1 turk",
+        "nr1 turk"
+      ]
+    }
+  ]
+}
