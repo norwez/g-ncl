@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "communityM3uUrls": [
     "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
     "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkey.m3u8",
@@ -281,22 +281,6 @@
       ]
     },
     {
-      "id": "cine1",
-      "name": "Cine 1",
-      "category": "Sinema",
-      "aliases": [
-        "cine 1",
-        "cine1",
-        "cine 1 tv",
-        "cine1 tv",
-        "cine 1 hd",
-        "cine1 hd"
-      ],
-      "directHlsUrls": [
-        "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8"
-      ]
-    },
-    {
       "id": "sabantv",
       "name": "Şaban TV (Kemal Sunal)",
       "category": "Sinema",
@@ -353,18 +337,6 @@
       ]
     },
     {
-      "id": "sinematurk",
-      "name": "Sinema Türk / Türk Sineması",
-      "category": "Sinema",
-      "aliases": [
-        "sinema turk",
-        "sinematurk",
-        "turk sinemasi",
-        "sinema tv",
-        "yerli sinema"
-      ]
-    },
-    {
       "id": "kanalplus",
       "name": "Kanal Plus (Sinema & Dizi)",
       "category": "Sinema",
@@ -373,6 +345,19 @@
         "kanalplus",
         "kanal plus tv"
       ]
+    },
+    {
+      "id": "ekoltv",
+      "name": "Ekol TV",
+      "category": "Sinema",
+      "aliases": [
+        "ekol tv",
+        "ekoltv",
+        "ekol",
+        "ekol tv hd"
+      ],
+      "webUrl": "https://www.ekoltv.com.tr/canli-yayin",
+      "youtubeLiveUrl": "https://www.youtube.com/@ekoltv/live"
     },
     {
       "id": "trthaber",
@@ -440,7 +425,8 @@
         "https://demiroren-live.daioncdn.net/cnnturk/cnnturk.m3u8",
         "https://demiroren.daioncdn.net/cnnturk/cnnturk.m3u8?app=cnnturk_web&ce=3",
         "https://cnnturk-live.daioncdn.net/cnnturk/cnnturk.m3u8"
-      ]
+      ],
+      "skipCommunityM3u": true
     },
     {
       "id": "szctv",
@@ -513,7 +499,9 @@
         "https://haberglobal-live.daioncdn.net/haberglobal/haberglobal.m3u8",
         "https://tv.ensonhaber.com/tv/tr/haberglobal/index.m3u8",
         "https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8"
-      ]
+      ],
+      "preferYoutubeHls": true,
+      "skipCommunityM3u": true
     },
     {
       "id": "tv100",
@@ -921,6 +909,21 @@
       "webUrl": "https://www.tv5.com.tr/canli-yayin",
       "youtubeLiveUrl": "https://www.youtube.com/@tv5televizyonu/live",
       "preferYoutubeHls": true
+    },
+    {
+      "id": "turkhaber",
+      "name": "Türk Haber TV",
+      "category": "Haber",
+      "aliases": [
+        "turk haber",
+        "turk haber tv",
+        "turkhaber",
+        "turkhaber tv",
+        "turkhabertv"
+      ],
+      "directHlsUrls": [
+        "https://edge1.socialsmart.tv/turkhaber/bant1/chunks.m3u8"
+      ]
     },
     {
       "id": "trtmuzik",
